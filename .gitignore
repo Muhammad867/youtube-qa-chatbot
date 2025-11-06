@@ -1,0 +1,10 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+
+# Virtual environment folder (if you have one)
+venv/
+.venv/
+ytchatbot/
